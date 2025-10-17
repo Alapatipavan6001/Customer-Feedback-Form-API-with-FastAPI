@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Feedback Form</title>
+</head>
+<body>
+    <h1>Feedback Form</h1>
+    <form action="/submit" method="post">
+        <label>Name:
+             <input type="text" name="name" required>
+            </label><br>
+        <label>Email: <input type="email" name="email" required></label>
+        <br>
+        <label>Feedback:<br>
+            <textarea name="feedback" rows="5" cols="30" required>
+
+            </textarea>
+        </label><br>
+        <button type="submit">Send</button>
+    </form>
+</body>
+
+</html>
